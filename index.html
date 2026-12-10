@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BoSynt · Tibetan sentence walkthrough</title>
+  <link rel="stylesheet" href="style.css?v=sentence-roots">
+  <script defer src="verse.js?v=sentence-roots"></script>
+  <script defer src="homage.js?v=sentence-roots"></script>
+  <script defer src="walkthrough.js?v=sentence-roots"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="brand">BoSynt</p>
+      <h1>Tibetan sentence walkthrough</h1>
+    </header>
+    <section class="source" aria-label="Sentence timeline">
+      <div class="section-head">
+        <div class="passage-controls">
+          <label class="sentence-label">Passage <select id="sentence"></select></label>
+          <div class="sentence-buttons" role="group" aria-label="Sentence navigation">
+            <button id="previous-sentence" type="button" aria-label="Previous sentence" aria-keyshortcuts="ArrowUp" title="Previous sentence">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 15 6-6 6 6"/></svg>
+            </button>
+            <button id="next-sentence" type="button" aria-label="Next sentence" aria-keyshortcuts="ArrowDown" title="Next sentence">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+          </div>
+        </div>
+        <span id="progress"></span>
+      </div>
+    </section>
+    <div class="board">
+      <section class="waiting" aria-labelledby="waiting-title">
+        <h2 id="waiting-title">Waiting phrases</h2>
+        <div class="blocks" id="waiting" class="waiting-content"></div>
+      </section>
+      <section class="sentence-line" aria-label="Current sentence">
+        <div id="words" class="words"></div>
+      <div class="controls" role="group" aria-label="Walkthrough navigation">
+        <button id="restart" type="button" aria-keyshortcuts="Shift+ArrowLeft" aria-label="Restart" title="Restart">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 10a7 7 0 1 1 .8 7M5 5v5h5"/></svg>
+        </button>
+        <button id="previous" type="button" aria-keyshortcuts="ArrowLeft" aria-label="Previous step" title="Previous step">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg>
+        </button>
+        <button id="next" type="button" aria-keyshortcuts="ArrowRight" aria-label="Next step" title="Next step">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m10 6 6 6-6 6"/></svg>
+        </button>
+        <button id="end" type="button" aria-keyshortcuts="Shift+ArrowRight" aria-label="Go to end" title="Go to end">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7 6 6 6-6 6m10-12v12"/></svg>
+        </button>
+      </div>
+      </section>
+      <section class="tabletop" aria-labelledby="tabletop-title">
+        <h2 id="tabletop-title">Tabletop</h2>
+        <div id="tabletop" class="tabletop-content"></div>
+      </section>
+    </div>
+
+  </main>
+</body>
+</html>
